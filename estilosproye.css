@@ -1,0 +1,169 @@
+/* ====== ESTILOS GENERALES ====== */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f8f9f5; /* fondo claro verdoso */
+    color: #222; /* texto principal en negro suave */
+    line-height: 1.6;
+}
+
+/* ====== ENCABEZADO ====== */
+.site-header {
+    background-color: #e7f3e7; /* verde muy claro */
+    border-bottom: 3px solid #2e8b57;
+}
+
+.title-primary {
+    color: #2e8b57;
+    font-weight: 700;
+}
+
+.tagline {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* Logo */
+.logo-img {
+    border-radius: 10px;
+    border: 2px solid #cfe7cf;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+    background-color: #2e8b57 !important; /* verde natural */
+}
+
+.navbar-brand {
+    color: #fff !important;
+    font-weight: 600;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #dff5df !important;
+}
+
+/* ====== SECCIÓN PRINCIPAL ====== */
+h2, h3, h4 {
+    color: #2e8b57;
+    font-family: 'Roboto Slab', serif;
+    font-weight: 700;
+}
+
+p {
+    color: #222;
+}
+
+/* ====== JUMBOTRON ====== */
+.bg-light {
+    background-color: #f0f8f0 !important;
+    border-left: 4px solid #2e8b57;
+}
+
+.btn-primary {
+    background-color: #2e8b57;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #257a4a;
+}
+
+/* ====== CARRUSEL ====== */
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.carousel-caption h5 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 1px 1px 3px #000;
+}
+
+.carousel-caption p {
+    color: #f1f1f1;
+    text-shadow: 1px 1px 3px #000;
+}
+
+/* ====== TARJETAS (ASIDE) ====== */
+.card {
+    border: 1px solid #cce3cc;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.card-title {
+    color: #2e8b57;
+    font-weight: 600;
+}
+
+/* ====== TABLAS ====== */
+.table {
+    background-color: #fff;
+    border: 1px solid #cde7cd;
+}
+
+.table thead {
+    background-color: #2e8b57;
+    color: #fff;
+}
+
+.table tbody tr:hover {
+    background-color: #f0f8f0;
+}
+
+/* ====== FOOTER ====== */
+footer {
+    background-color: #2e8b57 !important;
+    color: #fff;
+    text-align: center;
+    border-top: 3px solid #1e633e;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+footer a {
+    color: #fff;
+    margin-left: 10px;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #dff5df;
+}
+
+/* ====== MODAL ====== */
+.modal-content {
+    border-radius: 12px;
+    border: 2px solid #2e8b57;
+}
+
+.modal-header {
+    background-color: #e8f5e9;
+    border-bottom: 2px solid #2e8b57;
+}
+
+.modal-title {
+    color: #2e8b57;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+    .title-primary {
+        font-size: 1.25rem;
+    }
+
+    .carousel-item img {
+        height: 250px;
+    }
+}
